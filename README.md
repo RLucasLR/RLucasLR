@@ -5,7 +5,7 @@ Hey, I'm Lucas. A full-stack developer and T Level Digital Software Development 
 ### What I'm building
 
 - **[Northbytes](https://northbytes.org)** — my software studio: custom web and mobile apps, built byte by byte.
-- **[rlucaslr.xyz](https://rlucaslr.xyz)** — my portfolio, built with Next.js.
+- **[Portfolio](https://lucas.ad)** — my portfolio, built with Next.js.
 
 ### Stats
 
